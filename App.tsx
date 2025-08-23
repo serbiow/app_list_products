@@ -39,7 +39,7 @@ export default function App() {
       style={styles.container}
       contentContainerStyle={{ paddingBottom: 84 }}
     >
-      <Text style={styles.title}>Lista de Comidas</Text>
+      <Text style={styles.title}>Lista de Produtos</Text>
       {listProducts.map((prod) => (
         <View style={styles.listContainer} key={prod.id}>
           <Text style={styles.productItem}>
